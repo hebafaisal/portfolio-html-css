@@ -22,6 +22,7 @@ Double-click `index.html` to open it in your browser. You don't need a server.
 - **Counting stats:** the numbers count up from zero.
 - **Project folders:** hover over a folder and it opens. Click it to see the project details.
 - **Mobile menu and "show more" button:** these are built with CSS only.
+- **Blog postcards:** one postcard for each blog topic, shown under a "Coming soon" message for now.
 - **Scroll reveal:** sections fade in as you scroll.
 - **Reduced motion:** if your device is set to reduce motion, all animations turn off.
 
@@ -48,6 +49,19 @@ portfolio-html/
 2. **Add the pop-up:** at the bottom of the page, copy one `<div class="modal" ...>` block. Set its `id` to the same name (`p-myproject`), then fill in the title, role, description, tags and link.
 
 On phones only the first 4 folders show. The rest appear when you tap "show more".
+
+### The blog
+
+The blog is not live yet. It shows four blurred postcards behind a "Coming soon" message. Each postcard is one blog topic:
+
+| Postcard | Topic | Class |
+|---|---|---|
+| Backend | backend development
+| Quality | software quality assurance
+| Art | my art
+| Milestones | my achievements 
+
+- **Post count:** the small number on a postcard is how many posts that topic has. To change it, edit the `<span class="postcard-count">` inside that postcard. A postcard with no posts has no count, like Backend.
 
 ### Change colours
 
