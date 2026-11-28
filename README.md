@@ -54,8 +54,8 @@ On phones only the first 4 folders show. The rest appear when you tap "show more
 
 The blog is not live yet. It shows four blurred postcards behind a "Coming soon" message. Each postcard is one blog topic:
 
-| Postcard | Topic | Class |
-|---|---|---|
+| Postcard | Topic 
+|---|---|
 | Backend | backend development
 | Quality | software quality assurance
 | Art | my art
